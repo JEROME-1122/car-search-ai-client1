@@ -16,7 +16,7 @@ function App() {
 
   const getCars = async () => {
     try {
-      const res = await axios.post("http://localhost:5000/recommend", {
+      const res = await axios.post("https://car-search-ai-server-1.onrender.com/recommend", {
         budget,
         fuel,
         priority,
